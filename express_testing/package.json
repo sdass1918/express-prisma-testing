@@ -1,0 +1,22 @@
+{
+  "name": "express_testing",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@jest/globals": "^30.4.1",
+    "@types/express": "^5.0.6",
+    "ts-jest": "^29.4.9"
+  },
+  "dependencies": {
+    "@types/supertest": "^7.2.0",
+    "express": "^5.2.1",
+    "supertest": "^7.2.2"
+  }
+}
